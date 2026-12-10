@@ -11,7 +11,7 @@ import os
 
 LINE = (
     "I bet Pak Budi's AI agent buys bitcoin under $41,666 in 2027, "
-    "then panic-sells it $5 in profit and calls itself a genius."
+    "then panic-sells it $5 in profit and calls itself a visionary."
 )
 
 
