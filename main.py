@@ -5,7 +5,7 @@ from pathlib import Path
 LINE = (
     "I bet in 2027 Jakarta widow Sari will sue her dead husband's AI executor "
     "for refusing his 0.84 bitcoin seed phrase, and a court unable to jail "
-    "software will freeze it as an heirless estate."
+    "software will freeze the coins as an heirless estate."
 )
 
 
